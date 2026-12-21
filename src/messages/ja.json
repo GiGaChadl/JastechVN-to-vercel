@@ -168,7 +168,6 @@
       "tag": "ケーススタディ",
       "title": "主な開発実績",
       "subtitle": "日本企業様とのプロジェクト実績の一部をご紹介します（NDA遵守のため一部匿名表記）。",
-      "viewAll": "すべての実績を見る",
       "problem": "課題",
       "solution": "解決策",
       "items": [
@@ -356,7 +355,7 @@
         "name": "Daniel Harper",
         "designation": "Nexora Systems プロダクトマネージャー"
       },
-      "user1": {
+      "user2": {
         "quote": "コード品質もテストも、最初のスプリントから日本の基準を満たしていました。リリース当日の不安がなくなりました。",
         "name": "Kenji Watanabe",
         "designation": "Hikari Logistics CTO"
@@ -379,7 +378,7 @@
     }
   },
   "about": {
-    "title": "Y日本企業のための、信頼されるテックパートナー",
+    "title": "日本企業のための、信頼されるテックパートナー",
     "description": "Jastech VNは高度な技術力、厳格な品質基準、そして日本語による円滑な意思疎通を武器に、お客様のデジタルトランスフォーメーションを強力に伴走支援します。"
   },
   "capability": {

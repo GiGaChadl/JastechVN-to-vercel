@@ -147,16 +147,19 @@ export function EncryptedText({
         // Khoảng trắng / xuống dòng: render thẳng để trình duyệt tự wrap
         if (isWhitespace(token[0])) {
           return (
-            <span key={tokenIndex} aria-hidden="true">
+            <span key={tokenIndex} aria-hidden="true" translate="no">
               {token}
             </span>
           )
         }
 
+        // translate="no": browser translators replace text nodes with <font>,
+        // detaching them from React so the animation freezes mid-scramble.
         return (
           <span
             key={tokenIndex}
             aria-hidden="true"
+            translate="no"
             className="relative inline-block whitespace-nowrap"
           >
             <span className="invisible">{token}</span>

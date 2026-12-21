@@ -20,7 +20,7 @@ export function InsightsSection() {
     thumbnail: insightImages[i],
     content: (
       <div className="text-white">
-        <h3 className="text-xl sm:text-2x1 font-bold mb-3 leading-snug">
+        <h3 className="text-xl sm:text-2xl font-bold mb-3 leading-snug">
           {t(`items.${i}.title`)}
         </h3>
         <div>
@@ -51,7 +51,7 @@ export function InsightsSection() {
           </p>
         </div>
 
-        <div className="max-w-6x1 mx-auto">
+        <div className="max-w-6xl mx-auto">
           <LayoutGrid cards={cards} />
         </div>
       </div>

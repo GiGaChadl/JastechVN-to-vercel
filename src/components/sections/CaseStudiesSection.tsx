@@ -1,4 +1,3 @@
-import { ArrowRight } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 import { LayoutGrid } from '../ui/layout-grid'
 
@@ -18,7 +17,7 @@ export function CaseStudiesSection() {
     thumbnail: caseImages[i],
     content: (
       <div className="text-white">
-        <h3 className="text-xl sm:text-2x1 font-bold mb-3 leading-snug">
+        <h3 className="text-xl sm:text-2xl font-bold mb-3 leading-snug">
           {t(`items.${i}.title`)}
         </h3>
         <div>
@@ -58,16 +57,9 @@ export function CaseStudiesSection() {
               {t('subtitle')}
             </p>
           </div>
-          <a
-            href="#contact"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:text-primary/80 transition flex-shrink-0"
-          >
-            <span>{t('viewAll')}</span>
-            <ArrowRight className="w-4 h-4" />
-          </a>
         </div>
 
-        <div className="max-w-6x1 mx-auto">
+        <div className="max-w-6xl mx-auto">
           <LayoutGrid cards={cards} />
         </div>
       </div>

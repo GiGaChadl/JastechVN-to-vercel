@@ -35,7 +35,7 @@ export function TestimonialSection() {
     },
   ]
   return (
-    <section id="challenges" className="py-20 bg-slate-50">
+    <section id="testimonials" className="py-20 bg-slate-50">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <AnimatedTestimonials testimonials={testimonials} />
       </div>
