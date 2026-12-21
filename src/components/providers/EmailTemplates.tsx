@@ -9,7 +9,7 @@ export interface ContactData {
 }
 
 const Brand = {
-  name: 'Jastech VN',
+  name: 'Jastech',
   buttonBg: '#4f46e5',
   bg: '#1a1a1a',
   text: '#ffffff',

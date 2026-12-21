@@ -42,7 +42,7 @@ export function Header({ locale }: HeaderProps) {
           </div>
           <div className="flex flex-col">
             <span className="text-xl font-bold tracking-tight text-navy group-hover:text-primary transition-colors">
-              JASTECH VN
+              Jastech
             </span>
           </div>
         </Link>

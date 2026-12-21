@@ -14,20 +14,20 @@
     "trust": "信頼",
     "challenges": "課題",
     "services": "サービス",
-    "whyJastech": "Jastech VNの強み",
+    "whyJastech": "Jastechの強み",
     "caseStudies": "実績紹介",
     "process": "開発プロセス",
     "techStack": "技術スタック",
     "delivery": "提供体制",
     "insights": "技術ブログ",
     "contact": "ご相談",
-    "about": "Jastech VNについて",
+    "about": "Jastechについて",
     "capabilities": "開発能力"
   },
   "home": {
     "hero": {
-      "title": "Jastech VN — 高品質な技術力と\n日本語コミュニケーションで、\n貴社のビジネス\n成長を加速させる",
-      "description": "Jastech VNは、日本の商習慣と品質基準を深く理解したBrSE（ブリッジSE）と経験豊富なベトナム人エンジニアが一体となり、Web・モバイルアプリ開発から運用保守まで伴走支援します。",
+      "title": "Jastech — 高品質な技術力と\n日本語コミュニケーションで、\n貴社のビジネス\n成長を加速させる",
+      "description": "Jastechは、日本の商習慣と品質基準を深く理解したBrSE（ブリッジSE）と経験豊富なベトナム人エンジニアが一体となり、Web・モバイルアプリ開発から運用保守まで伴走支援します。",
       "ctaPrimary": "無料で相談・お見積り",
       "ctaSecondary": "開発実績を見る",
       "metric1": "98%",
@@ -68,7 +68,7 @@
       "tag": "私たちが解決する課題",
       "JastechSolution": "ジャステック・ソリューションズ",
       "title": "日本企業の「開発リソース不足」と「品質不安」を解消",
-      "subtitle": "オフショア開発でよくある課題を、Jastech VN独自の体制と品質管理でクリアにします。",
+      "subtitle": "オフショア開発でよくある課題を、Jastech独自の体制と品質管理でクリアにします。",
       "items": [
         {
           "title": "IT人材・エンジニア不足",
@@ -134,8 +134,8 @@
       ]
     },
     "whyJastech": {
-      "tag": "なぜJASTECH VNを選ぶの？",
-      "title": "なぜJastech VNが選ばれるのか",
+      "tag": "なぜJastechを選ぶの？",
+      "title": "なぜJastechが選ばれるのか",
       "subtitle": "技術力だけでなく、日本のビジネス文化と高いコミュニケーション精度で選ばれ続けています。",
       "points": [
         {
@@ -379,7 +379,7 @@
   },
   "about": {
     "title": "日本企業のための、信頼されるテックパートナー",
-    "description": "Jastech VNは高度な技術力、厳格な品質基準、そして日本語による円滑な意思疎通を武器に、お客様のデジタルトランスフォーメーションを強力に伴走支援します。"
+    "description": "Jastechは高度な技術力、厳格な品質基準、そして日本語による円滑な意思疎通を武器に、お客様のデジタルトランスフォーメーションを強力に伴走支援します。"
   },
   "capability": {
     "title": "堅牢な開発プロセスと最先端の技術スタック",
@@ -391,7 +391,7 @@
     "contactTitle": "お問い合わせ情報",
     "address": "ベトナム・ハノイ市 / ホーチミン市",
     "email": "jastech@iro-kkj.org",
-    "copyright": "© {year} Jastech VN Co., Ltd. All rights reserved.",
-    "companyName": "株式会社Jastech VN"
+    "copyright": "© {year} Jastech Co., Ltd. All rights reserved.",
+    "companyName": "株式会社Jastech"
   }
 }
