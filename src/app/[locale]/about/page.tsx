@@ -20,7 +20,7 @@ export default async function AboutPage({
         {/* 2. Testimonial  */}
         <TestimonialSection />
 
-        {/* 3. Why Choose Jastech */}
+        {/* 3. Why Choose JASTECH */}
         <WhyJastechSection />
 
         {/* 4. Japan-Vietnam Hybrid Delivery Model */}

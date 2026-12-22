@@ -35,7 +35,7 @@ export function WhyJastechSection() {
         <div className="mx-auto max-w-6xl">
           <SwipeCarousel
             image="https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=1600&auto=format&fit=crop"
-            imageAlt="Jastech team collaboration"
+            imageAlt="JASTECH team collaboration"
             slides={slides}
           />
         </div>

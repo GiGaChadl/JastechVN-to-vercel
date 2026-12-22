@@ -14,20 +14,20 @@
     "trust": "Trust",
     "challenges": "Challenges",
     "services": "Services",
-    "whyJastech": "Why Jastech",
+    "whyJastech": "Why JASTECH",
     "caseStudies": "Case Studies",
     "process": "Process",
     "delivery": "Delivery Model",
     "techStack": "Tech Stack",
     "insights": "Insights",
     "contact": "Contact",
-    "about": "About Jastech",
+    "about": "About JASTECH",
     "capabilities": "Capabilities"
   },
   "home": {
     "hero": {
-      "title": "Welcome to Jastech — Accelerating Your Business Growth with High Technical Standards & Fluent Japanese Communication",
-      "description": "Jastech unites Bridge SEs who deeply comprehend Japanese business practices with skilled Vietnamese engineers, delivering end-to-end web, mobile app development, and ongoing maintenance.",
+      "title": "Welcome to JASTECH — Accelerating Your Business Growth with High Technical Standards & Fluent Japanese Communication",
+      "description": "JASTECH unites Bridge SEs who deeply comprehend Japanese business practices with skilled Vietnamese engineers, delivering end-to-end web, mobile app development, and ongoing maintenance.",
       "ctaPrimary": "Request Consultation & Estimate",
       "ctaSecondary": "View Case Studies",
       "metric1": "98%",
@@ -66,9 +66,9 @@
     },
     "challenges": {
       "tag": "CHALLENGES WE SOLVE",
-      "JastechSolution": "Jastech Solution",
+      "JastechSolution": "JASTECH Solution",
       "title": "Solving Engineering Shortages & Quality Concerns for Japanese Enterprises",
-      "subtitle": "Eliminating common offshore outsourcing pain points with Jastech's robust structure and strict quality control.",
+      "subtitle": "Eliminating common offshore outsourcing pain points with JASTECH's robust structure and strict quality control.",
       "items": [
         {
           "title": "Scarcity of Domestic IT Engineers",
@@ -134,8 +134,8 @@
       ]
     },
     "whyJastech": {
-      "tag": "WHY CHOOSE Jastech",
-      "title": "Why Japanese Clients Choose Jastech",
+      "tag": "WHY CHOOSE JASTECH",
+      "title": "Why Japanese Clients Choose JASTECH",
       "subtitle": "Selected not only for engineering prowess, but for deep understanding of Japanese business culture and flawless communication.",
       "points": [
         {
@@ -391,7 +391,7 @@
     "contactTitle": "Contact Info",
     "address": "Hanoi & Ho Chi Minh City, Vietnam",
     "email": "jastech@iro-kkj.org",
-    "copyright": "© {year} Jastech Co., Ltd. All rights reserved.",
-    "companyName": "Jastech Co., Ltd."
+    "copyright": "© {year} JASTECH COMPANY LIMITED. All rights reserved.",
+    "companyName": "JASTECH COMPANY LIMITED"
   }
 }

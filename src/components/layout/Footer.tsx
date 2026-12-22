@@ -23,7 +23,7 @@ export function Footer({ locale }: FooterProps) {
               <div className="relative w-48 h-16 overflow-hidden bg-white flex-shrink-0">
                 <Image
                   src="/images/logo_Jastech.jpg"
-                  alt="Jastech Logo"
+                  alt="JASTECH Logo"
                   fill
                   className="object-cover"
                 />

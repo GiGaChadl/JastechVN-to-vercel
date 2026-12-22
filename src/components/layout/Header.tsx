@@ -34,7 +34,7 @@ export function Header({ locale }: HeaderProps) {
           <div className="relative w-24 h-7  overflow-hidden border-slate-1500 shadow-sm flex-shrink-0">
             <Image
               src="/images/logo_Jastech.jpg"
-              alt="Jastech Logo"
+              alt="JASTECH Logo"
               fill
               className="object-cover"
               priority
@@ -42,7 +42,7 @@ export function Header({ locale }: HeaderProps) {
           </div>
           <div className="flex flex-col">
             <span className="text-xl font-bold tracking-tight text-navy group-hover:text-primary transition-colors">
-              Jastech
+              JASTECH
             </span>
           </div>
         </Link>

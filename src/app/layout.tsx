@@ -16,11 +16,11 @@ const notoSansJP = Noto_Sans_JP({
 
 export const metadata: Metadata = {
   title: {
-    default: 'Jastech | Vietnam Software Development Partner for Japanese Companies',
-    template: '%s | Jastech',
+    default: 'JASTECH | Vietnam Software Development Partner for Japanese Companies',
+    template: '%s | JASTECH',
   },
   description:
-    'Jastech is a trusted software development partner in Vietnam for Japanese companies. We provide web development, application development, and maintenance services with transparent communication.',
+    'JASTECH is a trusted software development partner in Vietnam for Japanese companies. We provide web development, application development, and maintenance services with transparent communication.',
   keywords: [
     'software development Vietnam',
     'Japanese company partner',
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
     'application development',
     'Vietnam IT partner',
   ],
-  authors: [{ name: 'Jastech' }],
-  creator: 'Jastech',
-  publisher: 'Jastech',
+  authors: [{ name: 'JASTECH' }],
+  creator: 'JASTECH',
+  publisher: 'JASTECH',
   robots: {
     index: true,
     follow: true,

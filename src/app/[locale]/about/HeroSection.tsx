@@ -20,7 +20,7 @@ export function HeroSection() {
       >
         <img
           src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1600&auto=format&fit=crop"
-          alt="Jastech Team"
+          alt="JASTECH Team"
           className="h-full w-full object-cover rounded-2xl"
         />
       </ContainerScroll>
