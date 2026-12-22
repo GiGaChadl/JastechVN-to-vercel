@@ -1,22 +1,12 @@
 import { ContactCtaSection } from '@/components/sections/ContactCtaSection'
 import { RecaptchaProvider } from '@/components/providers/RecaptchaProvider'
 
-export default async function ContactPage({
-  params,
-}: {
-  params: Promise<{ locale: string }>
-}) {
-  const { locale } = await params
-
+export default function ContactPage() {
   return (
-    <div className="flex min-h-screen flex-col bg-white">
-      {/* Main Page Content divided into modular sections */}
-      <RecaptchaProvider>
-        <main className="flex-1">
-          {/* 1. Contact & Consultation CTA */}
-          <ContactCtaSection />
-        </main>
-      </RecaptchaProvider>
-    </div>
+    <RecaptchaProvider>
+      <main className="flex-1 flex flex-col">
+        <ContactCtaSection headingLevel="h1" />
+      </main>
+    </RecaptchaProvider>
   )
 }

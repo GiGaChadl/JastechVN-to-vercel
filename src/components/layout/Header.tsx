@@ -1,142 +1,173 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import Link from 'next/link'
-import Image from 'next/image'
-import { Menu, X, Globe } from 'lucide-react'
+import { usePathname } from 'next/navigation'
 import { useTranslations } from 'next-intl'
+import { Icon } from '@/components/retro/icons'
+import { SharedLayoutBg } from '@/components/motion/shared-layout-bg'
+import { Drawer } from '@/components/motion/drawer'
+import {
+  MorphPopover,
+  MorphPopoverContent,
+  MorphPopoverTrigger,
+} from '@/components/motion/popover-morph'
 
 interface HeaderProps {
   locale: string
 }
 
 export function Header({ locale }: HeaderProps) {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+  const [open, setOpen] = useState(false)
+  const [quickOpen, setQuickOpen] = useState(false)
+  const pathname = usePathname() || `/${locale}`
   const tNav = useTranslations('nav')
-  const tCommon = useTranslations('common')
+  const tQuick = useTranslations('nav.quick')
+  const tFooter = useTranslations('footer')
+  const tCta = useTranslations('home.contactCta')
+
+  useEffect(() => {
+    setOpen(false)
+    setQuickOpen(false)
+  }, [pathname])
 
   const navLinks = [
-    { href: `#services`, label: tNav('services') },
-    { href: `/${locale}/about`, label: tNav('about') },
+    { href: `/${locale}#services`, label: tNav('services') },
+    { href: `/${locale}#case-studies`, label: tNav('caseStudies') },
     { href: `/${locale}/capabilities`, label: tNav('capabilities') },
-    { href: `#case-studies`, label: tNav('caseStudies') },
-    { href: `/${locale}/contact`, label: tNav('contact') },
+    { href: `/${locale}/about`, label: tNav('about') },
   ]
 
   const targetLocale = locale === 'ja' ? 'en' : 'ja'
-  const targetLocaleLabel = locale === 'ja' ? 'English' : '日本語'
+  const switchHref = pathname.replace(/^\/(ja|en)(?=\/|$)/, `/${targetLocale}`)
+  const email = tFooter('email')
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80 transition-all">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-        {/* Brand Logo */}
-        <Link href={`/${locale}`} className="flex items-center gap-3 group">
-          <div className="relative w-24 h-7  overflow-hidden border-slate-1500 shadow-sm flex-shrink-0">
-            <Image
-              src="/images/logo_Jastech.jpg"
-              alt="Jastech Logo"
-              fill
-              className="object-cover"
-              priority
-            />
-          </div>
-          <div className="flex flex-col">
-            <span className="text-xl font-bold tracking-tight text-navy group-hover:text-primary transition-colors">
-              Jastech
-            </span>
-          </div>
+    <header className="r-header">
+      <div className="r-wrap r-bar">
+        <Link href={`/${locale}`} className="r-brand" aria-label="JASTECH">
+          <span className="r-oval">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/images/logo_Jastech.jpg" alt="JAS" width={78} height={26} />
+          </span>
+          <b>JASTECH</b>
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-8">
-          {/* Desktop Navigation */}
-          <Link
-            href={`/${locale}#services`}
-            className="text-sm font-medium text-slate-600 hover:text-primary transition-colors py-2"
+        <nav className="r-menu" aria-label="Main">
+          <SharedLayoutBg
+            className="w-auto flex-row gap-[26px] max-[1100px]:gap-[18px]"
+            inset={12}
+            pillClassName="rounded-full bg-[rgba(240,180,60,.38)]"
           >
-            {tNav('services')}
-          </Link>
-
-          <Link
-            href={`/${locale}/about`}
-            className="text-sm font-medium text-slate-600 hover:text-primary transition-colors py-2"
-          >
-            {tNav('about')}
-          </Link>
-
-          <Link
-            href={`/${locale}/capabilities`}
-            className="text-sm font-medium text-slate-600 hover:text-primary transition-colors py-2"
-          >
-            {tNav('capabilities')}
-          </Link>
-
-          <Link
-            href={`/${locale}#case-studies`}
-            className="text-sm font-medium text-slate-600 hover:text-primary transition-colors py-2"
-          >
-            {tNav('caseStudies')}
-          </Link>
-          <Link
-            href={`/${locale}/contact`}
-            className="text-sm font-medium text-slate-600 hover:text-primary transition-colors py-2"
-          >
-            {tNav('contact')}
-          </Link>
-        </nav>
-        {/* Actions (Language Switcher + CTA) */}
-        <div className="hidden md:flex items-center gap-4">
-          {/* Language Switcher Button */}
-          <Link
-            href={`/${targetLocale}`}
-            className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 transition"
-            title="Switch Language"
-          >
-            <Globe className="w-3.5 h-3.5 text-primary" />
-            <span>{targetLocaleLabel}</span>
-          </Link>
-        </div>
-
-        {/* Mobile menu button */}
-        <div className="flex md:hidden items-center gap-2">
-          <Link
-            href={`/${targetLocale}`}
-            className="p-2 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold flex items-center gap-1"
-          >
-            <Globe className="w-3.5 h-3.5 text-primary" />
-            <span>{locale === 'ja' ? 'EN' : 'JA'}</span>
-          </Link>
-          <button
-            type="button"
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="p-2 rounded-lg text-slate-700 hover:bg-slate-100"
-            aria-label="Toggle mobile menu"
-          >
-            {mobileMenuOpen ? (
-              <X className="w-6 h-6" />
-            ) : (
-              <Menu className="w-6 h-6" />
-            )}
-          </button>
-        </div>
-      </div>
-
-      {/* Mobile Drawer */}
-      {mobileMenuOpen && (
-        <div className="md:hidden border-b border-slate-200 bg-white px-4 pt-2 pb-6 shadow-lg animate-fade-in">
-          <div className="flex flex-col space-y-3">
             {navLinks.map((item) => (
-              <a
+              <Link
                 key={item.href}
                 href={item.href}
-                onClick={() => setMobileMenuOpen(false)}
-                className="px-3 py-2 text-base font-medium text-slate-700 hover:text-primary hover:bg-slate-50 rounded-md"
+                aria-current={pathname === item.href ? 'page' : undefined}
               >
                 {item.label}
-              </a>
+              </Link>
             ))}
+          </SharedLayoutBg>
+        </nav>
+
+        <Link
+          href={switchHref}
+          className="r-lang"
+          hrefLang={targetLocale}
+          lang={targetLocale}
+        >
+          <Icon name="lang" />
+          {targetLocale === 'en' ? 'EN' : 'JA'}
+        </Link>
+
+        <MorphPopover open={quickOpen} onOpenChange={setQuickOpen} className="r-quick">
+          <MorphPopoverTrigger>
+            <button type="button" className="r-pill">
+              {tNav('contact')}
+            </button>
+          </MorphPopoverTrigger>
+          <MorphPopoverContent align="end" sideOffset={12} radius={24} className="r-quick-panel">
+            <p className="r-quick-ttl">{tQuick('title')}</p>
+            <a className="r-quick-row" href={`mailto:${email}`}>
+              <Icon name="mail" />
+              <span>
+                <small>{tQuick('mail')}</small>
+                {email}
+              </span>
+            </a>
+            <div className="r-quick-row">
+              <Icon name="clock" />
+              <span>
+                <small>{tQuick('reply')}</small>
+                {tCta('note')}
+              </span>
+            </div>
+            <div className="r-quick-row">
+              <Icon name="shield" />
+              <span>{tCta('nda')}</span>
+            </div>
+            <Link
+              href={`/${locale}/contact`}
+              className="r-pill r-quick-go"
+              onClick={() => setQuickOpen(false)}
+            >
+              {tQuick('form')}
+              <Icon name="arrow" />
+            </Link>
+          </MorphPopoverContent>
+        </MorphPopover>
+
+        <button
+          type="button"
+          className="r-burger"
+          onClick={() => setOpen(true)}
+          aria-expanded={open}
+          aria-controls="r-drawer"
+          aria-label={tQuick('openMenu')}
+        >
+          <Icon name="menu" />
+        </button>
+      </div>
+
+      <Drawer
+        open={open}
+        onOpenChange={setOpen}
+        side="right"
+        ariaLabel={tQuick('menu')}
+        labels={{ close: tQuick('closeMenu') }}
+        className="r-mdrawer"
+        backdropClassName="bg-[rgba(22,35,63,.5)] backdrop-blur-none"
+      >
+        <div id="r-drawer" className="r-mdrawer-in">
+          <div className="r-mdrawer-head">
+            <b>JASTECH</b>
+            <button
+              type="button"
+              className="r-burger"
+              onClick={() => setOpen(false)}
+              aria-label={tQuick('closeMenu')}
+            >
+              <Icon name="x" />
+            </button>
           </div>
+          <nav aria-label="Mobile">
+            {navLinks.map((item) => (
+              <Link key={item.href} href={item.href} onClick={() => setOpen(false)}>
+                {item.label}
+              </Link>
+            ))}
+            <Link href={switchHref} hrefLang={targetLocale} lang={targetLocale}>
+              <Icon name="lang" />
+              {targetLocale === 'en' ? 'English' : '日本語'}
+            </Link>
+          </nav>
+          <Link href={`/${locale}/contact`} className="r-pill" onClick={() => setOpen(false)}>
+            {tNav('contact')}
+            <Icon name="arrow" />
+          </Link>
         </div>
-      )}
+      </Drawer>
     </header>
   )
 }

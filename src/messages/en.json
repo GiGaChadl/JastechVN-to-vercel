@@ -8,26 +8,41 @@
     "contact": "Contact",
     "privacy": "Privacy Policy",
     "notFound": "Page not found",
-    "loading": "Loading..."
+    "loading": "Loading...",
+    "sample": "Sample",
+    "chrome": {
+      "dismiss": "Dismiss notification",
+      "region": "Notifications",
+      "backToTop": "Back to top"
+    }
   },
   "nav": {
     "trust": "Trust",
     "challenges": "Challenges",
     "services": "Services",
-    "whyJastech": "Why Jastech",
+    "whyJastech": "Why JASTECH",
     "caseStudies": "Case Studies",
     "process": "Process",
     "delivery": "Delivery Model",
     "techStack": "Tech Stack",
     "insights": "Insights",
     "contact": "Contact",
-    "about": "About Jastech",
-    "capabilities": "Capabilities"
+    "about": "About JASTECH",
+    "capabilities": "Capabilities",
+    "quick": {
+      "title": "Talk to us",
+      "mail": "Email us directly",
+      "reply": "Response time",
+      "form": "Use the inquiry form",
+      "menu": "Menu",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu"
+    }
   },
   "home": {
     "hero": {
-      "title": "Welcome to Jastech — Accelerating Your Business Growth with High Technical Standards & Fluent Japanese Communication",
-      "description": "Jastech unites Bridge SEs who deeply comprehend Japanese business practices with skilled Vietnamese engineers, delivering end-to-end web, mobile app development, and ongoing maintenance.",
+      "title": "Welcome to JASTECH — Accelerating Your Business Growth with High Technical Standards & Fluent Japanese Communication",
+      "description": "JASTECH unites <term>Bridge SEs</term> who deeply comprehend Japanese business practices with skilled Vietnamese engineers, delivering end-to-end web, mobile app development, and ongoing maintenance.",
       "ctaPrimary": "Request Consultation & Estimate",
       "ctaSecondary": "View Case Studies",
       "metric1": "98%",
@@ -35,7 +50,12 @@
       "metric2": "N1/N2",
       "metric2Label": "Dedicated BrSE Onsite",
       "metric3": "50+",
-      "metric3Label": "Projects Delivered to Japan"
+      "metric3Label": "Projects Delivered to Japan",
+      "headline": "Accelerating your business growth with high technical standards and <t>fluent Japanese communication</t>",
+      "tvAria": "Television screen: a live line between Tokyo and Hanoi, relayed in Japanese by a Bridge SE",
+      "tvOnAir": "On air · Signal clear",
+      "tvCaption": "Tokyo to Hanoi, relayed in Japanese",
+      "brseTip": "Bilingual engineers who connect your team with our developers in Vietnam. They handle requirements definition and specifications, and meet with you directly in Japanese."
     },
     "trust": {
       "tag": "TRUST & TRACK RECORD",
@@ -66,9 +86,9 @@
     },
     "challenges": {
       "tag": "CHALLENGES WE SOLVE",
-      "JastechSolution": "Jastech Solution",
+      "JastechSolution": "JASTECH Solution",
       "title": "Solving Engineering Shortages & Quality Concerns for Japanese Enterprises",
-      "subtitle": "Eliminating common offshore outsourcing pain points with Jastech's robust structure and strict quality control.",
+      "subtitle": "Eliminating common offshore outsourcing pain points with JASTECH's robust structure and strict quality control.",
       "items": [
         {
           "title": "Scarcity of Domestic IT Engineers",
@@ -134,8 +154,8 @@
       ]
     },
     "whyJastech": {
-      "tag": "WHY CHOOSE Jastech",
-      "title": "Why Japanese Clients Choose Jastech",
+      "tag": "WHY CHOOSE JASTECH",
+      "title": "Why Japanese Clients Choose JASTECH",
       "subtitle": "Selected not only for engineering prowess, but for deep understanding of Japanese business culture and flawless communication.",
       "points": [
         {
@@ -162,7 +182,8 @@
           "title": "Long-term Strategic Partnership",
           "desc": "More than an offshore vendor — we act as your trusted technology partner committed to your digital product's sustainable growth."
         }
-      ]
+      ],
+      "panelFoot": "6 / 6 lit"
     },
     "caseStudies": {
       "tag": "CASE STUDIES",
@@ -177,7 +198,12 @@
           "title": "Core B2B E-Commerce System Modernization",
           "problem": "Legacy system had escalating maintenance overhead and lacked mobile responsiveness.",
           "solution": "Re-engineered with Next.js microservices. Response speed improved threefold, order processing fully automated.",
-          "tech": ["Next.js", "NestJS", "PostgreSQL", "AWS"],
+          "tech": [
+            "Next.js",
+            "NestJS",
+            "PostgreSQL",
+            "AWS"
+          ],
           "result": "Page load time reduced by 60% / Operational cost lowered by 35%"
         },
         {
@@ -186,7 +212,12 @@
           "title": "Real-time Fleet Dispatch & Driver App",
           "problem": "Paper manifests and phone check-ins caused shipment delays and tracking blind spots.",
           "solution": "Built cross-platform app with Flutter featuring real-time GPS tracking and digital sign-off.",
-          "tech": ["Flutter", "Go", "Firebase", "GCP"],
+          "tech": [
+            "Flutter",
+            "Go",
+            "Firebase",
+            "GCP"
+          ],
           "result": "Dispatch efficiency boosted by 45% / Zero missed deliveries"
         },
         {
@@ -195,10 +226,21 @@
           "title": "Talent Assessment & Performance Review SaaS",
           "problem": "In-house talent scarcity posed high risks to missing strict market launch deadlines.",
           "solution": "Assembled a dedicated lab team (1 BrSE + 4 engineers) in 2 weeks, delivering the MVP via Agile sprints.",
-          "tech": ["React", "TypeScript", "Node.js", "Docker"],
+          "tech": [
+            "React",
+            "TypeScript",
+            "Node.js",
+            "Docker"
+          ],
           "result": "Launched successfully on target / Continuous development ongoing"
         }
-      ]
+      ],
+      "tech": "Tech",
+      "hint": "Select a slide to project the details.",
+      "close": "Close",
+      "prev": "Previous",
+      "next": "Next",
+      "viewerLabel": "Case study"
     },
     "process": {
       "tag": "DEVELOPMENT PROCESS",
@@ -235,7 +277,11 @@
           "name": "Production Launch & Support",
           "desc": "Safe release and continuous uptime & enhancement support"
         }
-      ]
+      ],
+      "tzTokyo": "Tokyo",
+      "tzHanoi": "Hanoi",
+      "tzGap": "Only 2 hours apart",
+      "tzLive": "Live local time at each office"
     },
     "delivery": {
       "tag": "DELIVERY MODEL",
@@ -268,7 +314,13 @@
       "categories": [
         {
           "name": "Frontend",
-          "skills": ["React", "Next.js", "TypeScript", "Vue.js", "Tailwind CSS"]
+          "skills": [
+            "React",
+            "Next.js",
+            "TypeScript",
+            "Vue.js",
+            "Tailwind CSS"
+          ]
         },
         {
           "name": "Backend",
@@ -347,7 +399,18 @@
           "description": "Please try again later."
         },
         "close": "Close"
-      }
+      },
+      "serviceLegend": "What do you need?",
+      "serviceType": "Service",
+      "companyLabel": "Company name",
+      "nameLabel": "Your name",
+      "emailLabel": "Business email",
+      "inquiryLabel": "Inquiry details",
+      "emailPlaceholder": "you@example.com",
+      "submit": "Request a free consultation",
+      "sending": "Sending…",
+      "nda": "We are happy to sign an NDA before discussing details",
+      "sent": "Sent"
     },
     "testimonial": {
       "user1": {
@@ -374,6 +437,42 @@
         "quote": "Delivery was on time, communication was transparent, and the team proactively suggested improvements. We have already extended the contract.",
         "name": "Rachel Nguyen",
         "designation": "VP of Technology at Orbit Finance"
+      },
+      "title": "What our partners say",
+      "note": "To be replaced with real client testimonials."
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "subtitle": "The questions we hear most from teams starting offshore development for the first time.",
+      "items": {
+        "scope": {
+          "q": "Can we talk to you before our requirements are final?",
+          "a": "Yes. Whether your requirements are still evolving or you just need a rough cost estimate, we're glad to help. Consultation and estimates are free."
+        },
+        "contract": {
+          "q": "What contract models do you offer?",
+          "a": "Choose between a project-based <ukeoi>fixed-price contract</ukeoi> or a dedicated <junin>Lab model (quasi-delegation)</junin>, depending on your needs."
+        },
+        "nda": {
+          "q": "Can we sign an NDA first?",
+          "a": "Yes. We can discuss your project after an NDA is in place. At kickoff we sign the NDA and master service agreement, then assign a dedicated BrSE and developers."
+        },
+        "comms": {
+          "q": "How do communication and progress tracking work?",
+          "a": "A Japanese-fluent BrSE is your single point of contact, and meetings can be held directly in Japanese. We share Backlog, Jira, Slack and GitHub, with daily updates and weekly reviews so nothing becomes a black box."
+        },
+        "timezone": {
+          "q": "How big is the time difference?",
+          "a": "Only 2 hours. Meetings and Slack chats happen within Tokyo business hours."
+        },
+        "reply": {
+          "q": "How quickly will you reply to an inquiry?",
+          "a": "Usually within one business day, in Japanese or English."
+        }
+      },
+      "terms": {
+        "ukeoi": "You pay for a finished deliverable. Scope, deadline and price are agreed up front.",
+        "junin": "You engage a dedicated team for a set period. Changes and additions are easy to absorb."
       }
     }
   },
@@ -391,7 +490,13 @@
     "contactTitle": "Contact Info",
     "address": "Hanoi & Ho Chi Minh City, Vietnam",
     "email": "jastech@iro-kkj.org",
-    "copyright": "© {year} Jastech Co., Ltd. All rights reserved.",
-    "companyName": "Jastech Co., Ltd."
+    "copyright": "© {year} JASTECH COMPANY LIMITED. All rights reserved.",
+    "companyName": "JASTECH COMPANY LIMITED"
+  },
+  "notFound": {
+    "title": "We couldn't find that page",
+    "description": "The address may have changed, or the page may have been removed.",
+    "home": "Back to home",
+    "contact": "Contact us"
   }
 }

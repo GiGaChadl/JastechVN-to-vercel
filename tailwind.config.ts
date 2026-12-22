@@ -12,7 +12,8 @@ const config: Config = {
       colors: {
         // Jastech brand colors
         primary: {
-          DEFAULT: 'hsl(var(--primary))',
+          DEFAULT: 'rgb(var(--bu-primary) / <alpha-value>)',
+          foreground: 'rgb(var(--bu-primary-fg) / <alpha-value>)',
           50: '#eff6ff',
           100: '#dbeafe',
           200: '#bfdbfe',
@@ -50,23 +51,19 @@ const config: Config = {
           800: '#155e75',
           900: '#164e63',
         },
-        background: 'hsl(var(--background))',
-        foreground: 'hsl(var(--foreground))',
-        muted: {
-          DEFAULT: 'hsl(var(--muted))',
-          foreground: 'hsl(var(--muted-foreground))',
-        },
-        card: {
-          DEFAULT: 'hsl(var(--card))',
-          foreground: 'hsl(var(--card-foreground))',
-        },
-        border: 'hsl(var(--border))',
-        input: 'hsl(var(--input))',
-        ring: 'hsl(var(--ring))',
-        destructive: {
-          DEFAULT: 'hsl(var(--destructive))',
-          foreground: 'hsl(var(--destructive-foreground))',
-        },
+        // beui motion components → retro palette (channel vars in retro.css)
+        background: 'rgb(var(--bu-background) / <alpha-value>)',
+        foreground: 'rgb(var(--bu-foreground) / <alpha-value>)',
+        muted: { DEFAULT: 'rgb(var(--bu-muted) / <alpha-value>)', foreground: 'rgb(var(--bu-muted-fg) / <alpha-value>)' },
+        card: { DEFAULT: 'rgb(var(--bu-card) / <alpha-value>)', foreground: 'rgb(var(--bu-foreground) / <alpha-value>)' },
+        popover: { DEFAULT: 'rgb(var(--bu-card) / <alpha-value>)', foreground: 'rgb(var(--bu-foreground) / <alpha-value>)' },
+        border: 'rgb(var(--bu-border) / <alpha-value>)',
+        'border-strong': 'rgb(var(--bu-border-strong) / <alpha-value>)',
+        input: 'rgb(var(--bu-border) / <alpha-value>)',
+        ring: 'rgb(var(--bu-ring) / <alpha-value>)',
+        success: 'rgb(var(--bu-success) / <alpha-value>)',
+        warning: 'rgb(var(--bu-warning) / <alpha-value>)',
+        destructive: { DEFAULT: 'rgb(var(--bu-destructive) / <alpha-value>)', foreground: 'rgb(var(--bu-primary-fg) / <alpha-value>)' },
       },
       borderRadius: {
         lg: 'var(--radius)',
@@ -74,13 +71,21 @@ const config: Config = {
         sm: 'calc(var(--radius) - 4px)',
       },
       fontFamily: {
-        sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
-        japanese: ['var(--font-noto-sans-jp)', 'sans-serif'],
+        sans: ['var(--font-jp)', 'sans-serif'],
+        japanese: ['var(--font-jp)', 'sans-serif'],
       },
       keyframes: {
         'fade-in': {
           '0%': { opacity: '0', transform: 'translateY(10px)' },
           '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        marquee: {
+          from: { transform: 'translateX(0)' },
+          to: { transform: 'translateX(calc(-100% - var(--gap, 1rem)))' },
+        },
+        'marquee-vertical': {
+          from: { transform: 'translateY(0)' },
+          to: { transform: 'translateY(calc(-100% - var(--gap, 1rem)))' },
         },
         'slide-in-from-right': {
           '0%': { transform: 'translateX(100%)' },
@@ -90,6 +95,8 @@ const config: Config = {
       animation: {
         'fade-in': 'fade-in 0.5s ease-out',
         'slide-in': 'slide-in-from-right 0.3s ease-out',
+        marquee: 'marquee 30s linear infinite',
+        'marquee-vertical': 'marquee-vertical 30s linear infinite',
       },
     },
   },
