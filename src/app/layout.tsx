@@ -1,17 +1,30 @@
 import type { Metadata } from 'next';
-import { Inter, Noto_Sans_JP } from 'next/font/google';
+import { Michroma, RocknRoll_One, Zen_Maru_Gothic } from 'next/font/google';
 import './globals.css';
+import './retro.css';
 
-const inter = Inter({
+// Retrofuturism type system (see DESIGN.md)
+const michroma = Michroma({
+  weight: '400',
   subsets: ['latin'],
-  variable: '--font-inter',
+  variable: '--font-space',
   display: 'swap',
 });
 
-const notoSansJP = Noto_Sans_JP({
+const rocknroll = RocknRoll_One({
+  weight: '400',
   subsets: ['latin'],
-  variable: '--font-noto-sans-jp',
+  variable: '--font-disp',
   display: 'swap',
+  preload: false,
+});
+
+const zenMaru = Zen_Maru_Gothic({
+  weight: ['500', '700', '900'],
+  subsets: ['latin'],
+  variable: '--font-jp',
+  display: 'swap',
+  preload: false,
 });
 
 export const metadata: Metadata = {
@@ -44,8 +57,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="ja" suppressHydrationWarning>
-      <body className={`${inter.variable} ${notoSansJP.variable} font-sans`}>
+    <html
+      lang="ja"
+      suppressHydrationWarning
+      className={`${michroma.variable} ${rocknroll.variable} ${zenMaru.variable}`}
+    >
+      <body>
         {children}
       </body>
     </html>

@@ -1,32 +1,30 @@
 import { useTranslations } from 'next-intl'
-import { BackgroundCubesGrid } from '@/components/ui/background-cubes-grid'
+import { NightSky } from '@/components/retro/icons'
 
 export function HeroSection() {
   const t = useTranslations('capability')
 
   return (
-    <div className="bg-slate-900">
-      <section className="relative py-20 bg-slate-900 text-white overflow-hidden">
-        <BackgroundCubesGrid
-          variant="perspective"
-          backgroundColor="#0f172a"
-          baseColor="#1e293b"
-          waveColor="#3b82f6"
-          glow={0.8}
-        />
-        {/* Lớp tối nhẹ để chữ dễ đọc, không chặn chuột */}
-        {/* <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-slate-900/80 via-slate-900/40 to-transparent" /> */}
-
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 max-w-5xl">
-          <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4">
-            {t('title')}
-          </h1>
-
-          <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
-            {t('description')}
-          </p>
+    <section className="r-phero">
+      <NightSky />
+      <div className="r-wrap r-phero-grid">
+        <div>
+          <h1>{t('title')}</h1>
+          <p>{t('description')}</p>
         </div>
-      </section>
-    </div>
+        <svg viewBox="0 0 300 300" aria-hidden="true" style={{ width: '100%', maxWidth: 380, justifySelf: 'center' }}>
+          <g fill="none" stroke="#8fc9c4" strokeWidth="2">
+            <ellipse cx="150" cy="150" rx="140" ry="50" />
+            <ellipse cx="150" cy="150" rx="140" ry="50" transform="rotate(60 150 150)" />
+            <ellipse cx="150" cy="150" rx="140" ry="50" transform="rotate(-60 150 150)" />
+          </g>
+          <circle cx="150" cy="150" r="34" fill="#fbf6e9" stroke="#16233f" strokeWidth="3" />
+          <circle cx="150" cy="150" r="12" fill="#e45d27" />
+          <circle cx="290" cy="150" r="9" fill="#f0b43c" />
+          <circle cx="80" cy="29" r="7" fill="#f0b43c" />
+          <circle cx="80" cy="271" r="7" fill="#8fc9c4" />
+        </svg>
+      </div>
+    </section>
   )
 }

@@ -8,7 +8,13 @@
     "contact": "お問い合わせ",
     "privacy": "プライバシーポリシー",
     "notFound": "ページが見つかりません",
-    "loading": "読み込み中..."
+    "loading": "読み込み中...",
+    "sample": "サンプル表記",
+    "chrome": {
+      "dismiss": "通知を閉じる",
+      "region": "通知",
+      "backToTop": "ページの先頭へ"
+    }
   },
   "nav": {
     "trust": "信頼",
@@ -22,12 +28,21 @@
     "insights": "技術ブログ",
     "contact": "ご相談",
     "about": "JASTECHについて",
-    "capabilities": "開発能力"
+    "capabilities": "開発能力",
+    "quick": {
+      "title": "ご相談窓口",
+      "mail": "メールで直接",
+      "reply": "返信の目安",
+      "form": "フォームで相談する",
+      "menu": "メニュー",
+      "openMenu": "メニューを開く",
+      "closeMenu": "メニューを閉じる"
+    }
   },
   "home": {
     "hero": {
       "title": "JASTECH — 高品質な技術力と\n日本語コミュニケーションで、\n貴社のビジネス\n成長を加速させる",
-      "description": "JASTECHは、日本の商習慣と品質基準を深く理解したBrSE（ブリッジSE）と経験豊富なベトナム人エンジニアが一体となり、Web・モバイルアプリ開発から運用保守まで伴走支援します。",
+      "description": "JASTECHは、日本の商習慣と品質基準を深く理解した<term>BrSE（ブリッジSE）</term>と経験豊富なベトナム人エンジニアが一体となり、Web・モバイルアプリ開発から運用保守まで伴走支援します。",
       "ctaPrimary": "無料で相談・お見積り",
       "ctaSecondary": "開発実績を見る",
       "metric1": "98%",
@@ -35,7 +50,12 @@
       "metric2": "N1/N2",
       "metric2Label": "専任BrSE常駐",
       "metric3": "50+",
-      "metric3Label": "日本案件デリバリー実績"
+      "metric3Label": "日本案件デリバリー実績",
+      "headline": "高品質な<wbr></wbr>技術力と<wbr></wbr><t>日本語コミュニケーション</t>で、<wbr></wbr>貴社のビジネス成長を<wbr></wbr>加速させる",
+      "tvAria": "テレビ画面：東京とハノイを結ぶ回線。BrSEが日本語で中継",
+      "tvOnAir": "On air · 回線良好",
+      "tvCaption": "東京とハノイを、日本語で中継中",
+      "brseTip": "日本語と開発の両方に通じ、お客様とベトナムの開発チームをつなぐエンジニア。要件定義から仕様書作成まで担当し、日本語で直接お打ち合わせできます。"
     },
     "trust": {
       "tag": "TRUST & TRACK RECORD",
@@ -162,7 +182,8 @@
           "title": "長期的なパートナーシップ",
           "desc": "単なる下請けではなく、貴社のプロダクトの成長を共に考える技術パートナーとして伴走します。"
         }
-      ]
+      ],
+      "panelFoot": "6 / 6 点灯"
     },
     "caseStudies": {
       "tag": "ケーススタディ",
@@ -177,7 +198,12 @@
           "title": "基幹連携型 B2Bコマースプラットフォーム刷新",
           "problem": "既存システムの老朽化により保守コストが増大、スマホ対応も遅れていた。",
           "solution": "Next.jsとマイクロサービス構成へ刷新。レスポンス速度を3倍に改善し受注処理を自動化。",
-          "tech": ["Next.js", "NestJS", "PostgreSQL", "AWS"],
+          "tech": [
+            "Next.js",
+            "NestJS",
+            "PostgreSQL",
+            "AWS"
+          ],
           "result": "ページ読み込み速度 60%短縮 / 運用コスト 35%削減"
         },
         {
@@ -186,7 +212,12 @@
           "title": "リアルタイム配送管理・ドライバー専用アプリ",
           "problem": "紙伝票と電話による配送追跡で業務非効率と配送遅延が発生していた。",
           "solution": "Flutterによるクロスプラットフォーム開発でGPSリアルタイム追跡と電子サインを導入。",
-          "tech": ["Flutter", "Go", "Firebase", "GCP"],
+          "tech": [
+            "Flutter",
+            "Go",
+            "Firebase",
+            "GCP"
+          ],
           "result": "配送業務効率 45%向上 / 配達完了ミスゼロを達成"
         },
         {
@@ -195,10 +226,21 @@
           "title": "人事評価・タレントマネジメントSaaSの新規開発",
           "problem": "自社エンジニア不足により新サービスのローンチ目標日に間に合わないリスク。",
           "solution": "BrSE1名＋エンジニア4名のラボ型チームを2週間で立ち上げ、アジャイルで開発完遂。",
-          "tech": ["React", "TypeScript", "Node.js", "Docker"],
+          "tech": [
+            "React",
+            "TypeScript",
+            "Node.js",
+            "Docker"
+          ],
           "result": "予定納期通りにローンチ成功 / 現在も継続開発中"
         }
-      ]
+      ],
+      "tech": "技術",
+      "hint": "スライドを選ぶと、詳細を映写します。",
+      "close": "閉じる",
+      "prev": "前へ",
+      "next": "次へ",
+      "viewerLabel": "開発実績"
     },
     "process": {
       "tag": "開発プロセス",
@@ -235,7 +277,11 @@
           "name": "本番公開・運用保守",
           "desc": "安全なリリースと、その後の安定稼働サポート"
         }
-      ]
+      ],
+      "tzTokyo": "東京",
+      "tzHanoi": "ハノイ",
+      "tzGap": "時差はわずか2時間",
+      "tzLive": "各拠点の現在時刻"
     },
     "delivery": {
       "tag": "配送モデル",
@@ -268,7 +314,13 @@
       "categories": [
         {
           "name": "Frontend",
-          "skills": ["React", "Next.js", "TypeScript", "Vue.js", "Tailwind CSS"]
+          "skills": [
+            "React",
+            "Next.js",
+            "TypeScript",
+            "Vue.js",
+            "Tailwind CSS"
+          ]
         },
         {
           "name": "Backend",
@@ -347,7 +399,18 @@
           "description": "時間をおいて、もう一度お試しください。"
         },
         "close": "閉じる"
-      }
+      },
+      "serviceLegend": "ご相談の種類",
+      "serviceType": "ご相談種別",
+      "companyLabel": "貴社名",
+      "nameLabel": "ご担当者名",
+      "emailLabel": "メールアドレス",
+      "inquiryLabel": "ご相談内容",
+      "emailPlaceholder": "you@example.co.jp",
+      "submit": "無料で相談・お見積り",
+      "sending": "送信中…",
+      "nda": "NDA（秘密保持契約）締結後のご相談も対応可能です",
+      "sent": "送信しました"
     },
     "testimonial": {
       "user1": {
@@ -374,6 +437,42 @@
         "quote": "納期は厳守、コミュニケーションは透明で、チームから改善提案も積極的にありました。すでに契約を延長しています。",
         "name": "Rachel Nguyen",
         "designation": "Orbit Finance テクノロジー担当VP"
+      },
+      "title": "パートナー企業様からの評価",
+      "note": "実際のお客様の声に差し替え予定です。"
+    },
+    "faq": {
+      "title": "よくあるご質問",
+      "subtitle": "はじめてのオフショア開発で、よくいただくご質問をまとめました。",
+      "items": {
+        "scope": {
+          "q": "要件がまだ固まっていなくても相談できますか？",
+          "a": "はい。「まだ要件が固まっていない」「まずは概算費用を知りたい」という段階でも大歓迎です。ご相談とお見積りは無料です。"
+        },
+        "contract": {
+          "q": "契約形態はどのようなものがありますか？",
+          "a": "プロジェクト単位の<ukeoi>受託開発（請負）</ukeoi>と、専任チームを組む<junin>ラボ型（準委任）</junin>から、用途に応じてお選びいただけます。"
+        },
+        "nda": {
+          "q": "NDA（秘密保持契約）は締結できますか？",
+          "a": "はい。NDA締結後のご相談にも対応しています。プロジェクト開始時には、NDA・基本契約を締結したうえで専任BrSEとエンジニアをアサインします。"
+        },
+        "comms": {
+          "q": "日本語でのやり取りや進捗管理はどうなりますか？",
+          "a": "日本語堪能なBrSEが窓口となり、日本語で直接お打ち合わせいただけます。Backlog、Jira、Slack、GitHubなどを共有し、毎日の進捗報告と週次定例でブラックボックス化を防ぎます。"
+        },
+        "timezone": {
+          "q": "時差はどのくらいありますか？",
+          "a": "時差はわずか2時間です。定例会議やSlackでのやり取りは、日本の営業時間内に行えます。"
+        },
+        "reply": {
+          "q": "問い合わせの返信までどのくらいかかりますか？",
+          "a": "通常、1営業日以内に日本語でご返信いたします。"
+        }
+      },
+      "terms": {
+        "ukeoi": "成果物の完成を約束する契約形態。仕様・納期・金額を事前に確定して進めます。",
+        "junin": "一定期間、専任チームの稼働を提供する契約形態。仕様の変更や追加に柔軟に対応できます。"
       }
     }
   },
@@ -393,5 +492,11 @@
     "email": "jastech@iro-kkj.org",
     "copyright": "© {year} JASTECH COMPANY LIMITED. All rights reserved.",
     "companyName": "JASTECH COMPANY LIMITED"
+  },
+  "notFound": {
+    "title": "お探しのページが見つかりませんでした",
+    "description": "URLが変更されたか、ページが削除された可能性があります。",
+    "home": "トップページへ戻る",
+    "contact": "お問い合わせ"
   }
 }

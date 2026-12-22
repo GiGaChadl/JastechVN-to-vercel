@@ -1,6 +1,9 @@
 import { HeroSection } from '@/components/sections/HeroSection'
 import { ServicesSection } from '@/components/sections/ServicesSection'
 import { CaseStudiesSection } from '@/components/sections/CaseStudiesSection'
+import { FaqSection } from '@/components/sections/FaqSection'
+import { ContactCtaSection } from '@/components/sections/ContactCtaSection'
+import { RecaptchaProvider } from '@/components/providers/RecaptchaProvider'
 
 export default async function HomePage({
   params,
@@ -10,18 +13,14 @@ export default async function HomePage({
   const { locale } = await params
 
   return (
-    <div className="flex min-h-screen flex-col bg-white">
-      {/* Main Page Content divided into modular sections */}
-      <main className="flex-1">
-        {/* 1. Hero Section */}
-        <HeroSection locale={locale} />
-
-        {/* 2. Core Services */}
-        <ServicesSection locale={locale} />
-
-        {/* 3. Featured Case Studies */}
-        <CaseStudiesSection />
-      </main>
-    </div>
+    <main className="flex-1 overflow-x-clip">
+      <HeroSection locale={locale} />
+      <ServicesSection locale={locale} />
+      <CaseStudiesSection />
+      <FaqSection />
+      <RecaptchaProvider>
+        <ContactCtaSection />
+      </RecaptchaProvider>
+    </main>
   )
 }

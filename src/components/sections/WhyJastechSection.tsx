@@ -1,43 +1,34 @@
 import { useTranslations } from 'next-intl'
-import { SwipeCarousel } from '@/components/ui/swipe-carousel'
+import { Icon, SectionTitle, type IconName } from '@/components/retro/icons'
 
+const icons: IconName[] = ['lang', 'check', 'eye', 'file', 'shield', 'link']
+
+/* Reasons as an instrument panel: six indicator lamps, all lit. */
 export function WhyJastechSection() {
   const t = useTranslations('home.whyJastech')
-  const slides = [0, 1, 2, 3, 4, 5].map((index) => (
-    <div key={index}>
-      <span className="text-xs font-bold tracking-widest text-white/70">
-        0{index + 1} / 06
-      </span>
-      <h3 className="mt-2 text-2xl font-bold md:text-3xl">
-        {t(`points.${index}.title`)}
-      </h3>
-      <p className="mt-3 text-sm leading-relaxed text-white/85 md:text-base">
-        {t(`points.${index}.desc`)}
-      </p>
-    </div>
-  ))
 
   return (
-    <section id="why-jastech" className="py-24 bg-slate-50/80 scroll-mt-20">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Tiêu đề section */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-xs font-bold tracking-widest text-primary uppercase">
-            {t('tag')}
-          </span>
-          <h2 className="text-2xl sm:text-4xl font-bold text-navy mt-2">
-            {t('title')}
-          </h2>
-          <p className="text-sm sm:text-base text-slate-600 mt-3">
-            {t('subtitle')}
-          </p>
-        </div>
-        <div className="mx-auto max-w-6xl">
-          <SwipeCarousel
-            image="https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=1600&auto=format&fit=crop"
-            imageAlt="JASTECH team collaboration"
-            slides={slides}
-          />
+    <section id="why-jastech" className="r-sec">
+      <div className="r-wrap">
+        <SectionTitle title={t('title')}>{t('subtitle')}</SectionTitle>
+        <div className="r-panel">
+          <div className="r-lamps">
+            {icons.map((icon, i) => (
+              <div key={icon} className="r-lamp">
+                <span className="r-bulb">
+                  <Icon name={icon} />
+                </span>
+                <div>
+                  <h3>{t(`points.${i}.title`)}</h3>
+                  <p>{t(`points.${i}.desc`)}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+          <div className="r-panel-foot r-lbl" aria-hidden="true">
+            <span>All systems go</span>
+            <span>{t('panelFoot')}</span>
+          </div>
         </div>
       </div>
     </section>
